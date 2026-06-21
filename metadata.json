@@ -1,0 +1,6 @@
+{
+  "name": "Retail Stock Insight Engine",
+  "description": "An interactive multi-agent system playground that generates AI agent briefings, technical indicators, and sentiment analysis for Kaggle capstone project submissions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
